@@ -1,0 +1,59 @@
+# PICO Vibe Lab 发布配置（基于 pico-release-cli-cn init 模板生成）
+# 提交流程：
+#   1. pico-release-cli-cn --json add      （校验配置与素材、分配 app.id 并获取私有仓库只读 Deploy Key）
+#   2. 在 GitHub 创建私有仓库并添加 Deploy Key，推送代码
+#   3. pico-release-cli-cn --json commit   （更新云端草稿并打开 preview_url 预览确认）
+#   4. pico-release-cli-cn --json push --wait --interval 10s --timeout 30m
+
+app:
+  id: "7719429782223568930"
+  name: "星港防线"
+  slogan: "8K 漫天星河全景立体沙盘，150 关全息卡牌构筑与 28 款 3D 城墙免费单机塔防"
+  description: |-
+    《星港防线》是一款基于 PICO Spatial SDK 6.3 原生打造的空间立体塔防单机游戏，将整座立体星际战场放进 8K 漫天星河与现实空间之中，零氪金、免联网即可体验完整长线养成与爽快清屏。
+
+    【核心特色】
+    1. 8K 漫天星河与可交互立体沙盘：大厅上方为悬浮式 SpatialUI 指挥台，下方为可手势捏合移动、双手缩放并支持一键锁定的 3D 微缩战场；支持游戏内 0% 纯透视至 100% 8K 漫天星河全景的平滑沉浸度调节，开战瞬间沙盘展开为全景立体防线。
+    2. 150 关四大异星战区与全 3D 立体激战：覆盖赤砂前哨、晶簇裂谷、秘垒防区与虚空裂隙四大战区，单局 20 波异星潮水配合精英与首领压迫推进；枪械弹匣连发、冰锥、熔爆、旋风与轨道激光全 3D 立体穿梭，支持点击战场调整集火方向与 2× 倍速。
+    3. 14 种基础技能与半空弧面全息三选一：局内升级在半空弹出空间弧面三选一全息技能卡，支持 4+1 技能槽、元素子弹选择与多分支词条构筑，每局均可组合不同流派。
+    4. 28 款独立建模 3D 城墙与百余款立体外观：内置 28 款专属造型与特效的 3D 立体城墙（日冕熔炉、地核引擎、幻影剧场、炫彩·恒星之冠等）实时换装，搭配百余款人物时装、环绕核心、枪械涂装与双佣兵副官协同防守。
+    5. 完整免费单机长线养成：提供 242+ 宝石词条搭配、合成与滚轮洗练，配合每日/每周活跃与先锋宝藏保底整件兑换，全靠局内游玩即可稳步凑齐满配阵容。
+  tags:
+    - vibelab_server_vibe_app_tag_strategy
+  category: game
+  icon: vibelab_assets/icon.jpg
+  landscape: vibelab_assets/landscape.jpg
+  detail_images:
+    - vibelab_assets/detail-1.jpg
+    - vibelab_assets/detail-2.jpg
+    - vibelab_assets/detail-3.jpg
+    - vibelab_assets/detail-4.jpg
+    - vibelab_assets/detail-5.jpg
+  videos: []
+
+version:
+  name: "V1.0.0"
+  notes: |-
+    V1.0.0 正式上线版本（免费单机完整版）：
+    - 开放 150 个主线关卡与四大异星战区（赤砂、晶簇、秘垒、虚空），同步开放环球救援、雾境迷宫、元素试炼与无尽终末玩法
+    - 实装 14 种基础技能、局内空间弧面 3 选 1 全息技能卡牌与完整词条流派体系
+    - 实装 28 款独立建模 3D 城墙、百余款人物时装与环绕核心、枪械皮肤及双佣兵副官系统
+    - 实装 8K ASTC 漫天星河穹顶与 0% 透视—100% 星空平滑沉浸度滑杆、沙盘拖拽缩放与防误触锁定
+    - 实装 242+ 宝石词条与洗练系统、每日/周活跃任务、先锋宝藏 200 抽保底与整件兑换
+  review_notes: |-
+    1. 本作为纯离线免费单机空间塔防，无需登录、无需外网服务器，启动即以 1 级初始指挥官账号从第 1 关开始体验全部核心玩法与养成系统。
+    2. 进入「出征 → 开始防守」可体验微缩沙盘展开、全 3D 枪械与技能弹道及升级弹出空间弧面 3 选 1 全息技能卡；大厅可体验宝石装备、技能防线、外观与 28 款 3D 城墙预览、每日/周活跃与先锋宝藏等系统。
+    3. 空间交互支持裸手捏合与手柄射线双操作：战斗中可通过沙盘握把拖拽/缩放战场，并支持点击「锁定握把」防误触；大厅与战斗工具栏顶部均提供「透视—星空」滑杆实时调节 0% 透视至 100% 8K 漫天星河沉浸度。
+
+build:
+  repo_url: "https://github.com/leeyuanxia/StarportDefenseMR"
+  repo_visibility: "private"
+  commit_sha: "6d2f7502b71e1df962b1f435364ff7901402f6d7"
+  tech_stack: android_spatial
+  ai_tool: Antigravity
+  ai_model: Gemini
+  features:
+    - hand_tracking
+    - controller_support
+    - mixed_reality
+  teammates: []

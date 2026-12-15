@@ -1,0 +1,77 @@
+package com.starport.defense.mr.domain.catalog
+
+import androidx.compose.ui.graphics.Color
+import com.starport.defense.mr.domain.model.CosmeticCategory
+import com.starport.defense.mr.domain.model.CosmeticItem
+
+/** One independent collectible per GLB. No skin-specific combat effects. */
+internal object StarportGunSkins {
+    private fun skin(id: String, name: String, tint: Long, design: String) = CosmeticItem(
+        id = id,
+        name = name,
+        category = CosmeticCategory.GUN,
+        modelId = id,
+        assetPath = "art/skins/$id.png",
+        accentColor = Color(tint),
+        bulletColorHex = tint,
+        unlocked = id == "gun_amber",
+        bonusLabel = "每星枪伤系数 +20%",
+        description = "$design。解锁后永久叠加枪伤，穿戴只改变外观。",
+        star1Desc = "1★ 枪伤系数 +20%",
+        star3Desc = "3★ 枪伤系数 +60%",
+        star5Desc = "5★ 枪伤系数 +100%",
+    )
+
+    val items = listOf(
+        skin("gun_amber", "琥珀双轨脉冲", 0xFFF2A93B, "深色机身与琥珀流光交织"),
+        skin("gun_nova", "极光冰棱步枪", 0xFF4CC9F0, "冰蓝晶棱映出极光"),
+        skin("gun_inferno", "炽核熔能步枪", 0xFFFF6B35, "火红熔纹环绕炽亮核心"),
+        skin("gun_plasma", "量子紫电竞枪", 0xFFA78BFA, "紫电辉光沿着轮廓游走"),
+        skin("gun_starmage", "烁星法典", 0xFF80D9FF, "悬浮书页与七芒星列围住蓝色魔晶"),
+        skin("gun_sunwyrm", "曜金游龙", 0xFFF5B941, "长鬃金龙盘绕赤焰宝珠"),
+        skin("gun_phoenix", "朱羽涅槃", 0xFFFF644D, "两翼火羽从赤红凤首向外铺开"),
+        skin("gun_koi", "锦鲤逐浪", 0xFFFF8453, "朱白锦鲤跃过青玉浪花"),
+        skin("gun_cat", "糖心猫爪", 0xFFFF91BE, "奶油猫掌配爱心软垫和小铃铛"),
+        skin("gun_siren", "幽海歌姬", 0xFF53D9CE, "贝壳托起海珠，鱼鳍环抱珊瑚"),
+        skin("gun_butterfly", "琉璃蝶梦", 0xFFBA91FF, "四瓣渐层蝶翼点缀水晶眼斑"),
+        skin("gun_orbit", "星轨仪", 0xFF62B3FF, "金色轨道交叠，行星绕过深蓝星核"),
+        skin("gun_dirigible", "云海飞艇", 0xFFE7BA74, "条纹浮囊悬着黄铜小船与舷窗"),
+        skin("gun_pagoda", "云阙天宫", 0xFFFF8066, "丹红立柱托起青瓦飞檐和垂灯"),
+        skin("gun_rosewindow", "圣堂花窗", 0xFFD9A0FC, "彩玻玫瑰窗环绕金色尖拱"),
+        skin("gun_whale", "蓝鲸巡游", 0xFF66BBFF, "圆润蓝鲸托着一簇水花"),
+        skin("gun_mech", "霓光机灵", 0xFF75E9E2, "方头小机灵伸出两只浮空手臂"),
+        skin("gun_harp", "月桂竖琴", 0xFFFFE49C, "弧形琴架装点月桂和一排金弦"),
+        skin("gun_fox", "青丘狐火", 0xFF64EBC1, "狐面与九尾簇拥碧色灵火"),
+        skin("gun_bamboo", "青竹熊猫", 0xFF95D775, "圆耳熊猫趴在翠竹和嫩叶间"),
+        skin("gun_jelly", "星河水母", 0xFFC786FF, "发光伞盖垂落珠串与流苏"),
+        skin("gun_octopus", "泡泡章鱼", 0xFFF78CCA, "八只小触手捧起一圈海泡"),
+        skin("gun_mantis", "翡翠螳螂", 0xFF55DB85, "翠绿昆虫张开叶片状前肢"),
+        skin("gun_peacock", "孔雀开屏", 0xFF41CDC7, "扇形翠羽镶有蓝金眼纹"),
+        skin("gun_lotus", "雪莲灯", 0xFFD6ACFF, "两层晶莹莲瓣托住一盏暖灯"),
+        skin("gun_orchid", "蝶兰春信", 0xFFF893BF, "弧形花枝缀满粉白蝴蝶兰"),
+        skin("gun_maple", "丹枫秋扇", 0xFFFF814A, "折扇骨间洒满赤金枫叶"),
+        skin("gun_crane", "瑞鹤祥云", 0xFFEAECE4, "朱顶白鹤掠过金边云纹"),
+        skin("gun_lion", "醒狮贺岁", 0xFFFF6250, "绒眉醒狮衔着红绸与金钱"),
+        skin("gun_rabbit", "月兔捣星", 0xFFC8B4FA, "长耳玉兔倚在金色新月上"),
+        skin("gun_shark", "鲨影破浪", 0xFF6CB0E4, "锯齿笑脸和背鳍穿过层层白浪"),
+        skin("gun_manta", "星斑鳐", 0xFF7596FF, "长尾飞鳐舒展星点双翼"),
+        skin("gun_turtle", "玄甲灵龟", 0xFF5CDBC0, "碧玉灵龟背着金边六角甲片"),
+        skin("gun_seahorse", "珊瑚海马", 0xFFFFAD72, "卷尾小海马和珊瑚枝并肩而立"),
+        skin("gun_eclipse", "蚀日黑曜", 0xFFC49BFF, "紫黑星体迸发弯曲的金色日珥"),
+        skin("gun_sundial", "昼光日晷", 0xFFF5C060, "放射日轮刻有十二枚琥珀时标"),
+        skin("gun_aurora", "极光雪境", 0xFF8CE6FF, "层叠冰峰上方飘着青绿极光带"),
+        skin("gun_comet", "流星列车", 0xFFF8AF53, "圆头小火车拖出星星状的尾迹"),
+        skin("gun_bonsai", "松山云隐", 0xFF81CC9D, "苍松斜生在青灰山石之间"),
+        skin("gun_tower", "钟楼夜曲", 0xFFE0AD70, "铜钟楼上嵌着罗马刻度与钟摆"),
+        skin("gun_bee", "蜂糖工坊", 0xFFFFC74B, "金色蜂房里住着圆滚滚的小蜜蜂"),
+        skin("gun_carousel", "梦幻木马", 0xFFFF95C7, "条纹伞顶下围着彩色旋转木马"),
+        skin("gun_candy", "薄荷甜心", 0xFFFF97AB, "螺旋棒糖夹着薄荷条和糖果蝴蝶结"),
+        skin("gun_cake", "草莓派对", 0xFFFF8B96, "奶油蛋糕上铺着草莓和生日蜡烛"),
+        skin("gun_vinyl", "霓虹唱片", 0xFFD697FF, "黑胶唱片环绕彩色音阶与音符"),
+        skin("gun_mask", "星梦假面", 0xFFDD83CD, "双翼舞会面具镶着宝石与锦羽"),
+        skin("gun_mushroom", "荧菇秘境", 0xFF80DFD6, "蓝绿蘑菇群落间飘着发光孢子"),
+        skin("gun_pumpkin", "南瓜夜宴", 0xFFFF904B, "尖顶巫师帽和笑脸南瓜灯"),
+        skin("gun_castle", "霜雪城堡", 0xFF9CDBFD, "蓝晶尖顶高塔围住雪白城垛"),
+        skin("gun_constellation", "鹿角星图", 0xFFF6D7A3, "枝状鹿角间串起一幅发光星图"),
+    )
+}

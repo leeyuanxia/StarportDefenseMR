@@ -1,0 +1,59 @@
+# Gradle files
+.gradle/
+.kotlin/
+build/
+
+# Local configuration file (sdk path, etc)
+local.properties
+
+# Log/OS Files
+*.log
+.DS_Store
+
+# Android Studio generated files and folders
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+output.json
+
+# IntelliJ
+*.iml
+.idea/
+misc.xml
+deploymentTargetDropDown.xml
+render.experimental.xml
+
+# Keystore files
+*.jks
+*.keystore
+
+# Google Services (e.g. APIs or Firebase)
+google-services.json
+
+# Android Profiling
+*.hprof
+
+# Sub-module build & backend runtime artifacts
+app/build/
+server/node_modules/
+server/dist/
+server/*.log
+*.sqlite
+*.db
+__pycache__/
+*.pyc
+.tmp/
+tmp/
+
+# Offline authoring sources, local scratch, promo media & Vibe Lab CLI state (not required for Android build)
+.scratch/
+.vibelab/
+assets/
+design/
+promo_video/
+docs/bastions-20261213/
+docs/balance-20261214/
+hs_err_pid*.log
+replay_pid*.log
+
